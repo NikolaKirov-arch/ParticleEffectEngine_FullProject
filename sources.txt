@@ -1,0 +1,14 @@
+src/parallel/ParallelEngine.java
+src/tools/TestAll.java
+src/distributed/mpi/ParticleSlice.java
+src/distributed/mpi/MPIServer.java
+src/distributed/mpi/MPIWorker.java
+src/distributed/mpi/MPILauncher.java
+src/sequential/SequentialEngine.java
+src/sequential/ParticleEffect.java
+src/common/Engine.java
+src/common/Config.java
+src/common/ParticlePool.java
+src/common/Particle.java
+src/Main.java
+src/gui/EnginePanel.java
